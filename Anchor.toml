@@ -1,0 +1,22 @@
+skip_local_validator = true
+
+[toolchain]
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+split_the_bill = "EgvBPRj5EKhpJWJ9GkTXpG4oa7PMWFdzAXo3BArHUsD"
+
+[programs.devnet]
+split_the_bill = "EgvBPRj5EKhpJWJ9GkTXpG4oa7PMWFdzAXo3BArHUsD"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "cargo test"
+
+[hooks]

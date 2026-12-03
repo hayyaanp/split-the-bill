@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "solana-dev": {
+      "commit": "6f7ee2dd1954fc29330a9d84d6d3ece3253ea398",
+      "computedHash": "1b7496d3cdbf0245dee9f08ac642cc89a787d53dd07248e1e282bcc096abe74c",
+      "skillPath": "skills/solana-dev/SKILL.md",
+      "source": "solana-foundation/solana-dev-skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
