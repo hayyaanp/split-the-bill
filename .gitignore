@@ -6,3 +6,6 @@ node_modules
 test-ledger
 .yarn
 .surfpool
+.next
+tsconfig.tsbuildinfo
+app/AGENTS.md
