@@ -7,5 +7,6 @@ test-ledger
 .yarn
 .surfpool
 .next
+out
 tsconfig.tsbuildinfo
 app/AGENTS.md

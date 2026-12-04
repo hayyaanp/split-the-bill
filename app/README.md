@@ -32,8 +32,26 @@ Other commands:
 
 ```bash
 npm run typecheck
-npm run build
+npm run build      # static export -> out/
+npm run preview    # serve the exported out/ directory
 ```
+
+## Deploy
+
+The dapp is entirely client-side, so it is built as a static export
+(`output: 'export'` in `next.config.ts`). `npm run build` writes `out/`; there is
+no Next.js server in production.
+
+Netlify settings are committed in the repo-root `netlify.toml`:
+
+- base directory: `app`
+- build command: `npm run build`
+- publish directory: `out`
+- `NETLIFY_NEXT_PLUGIN_SKIP=true` so Netlify serves the static export directly
+  instead of running its Next.js runtime
+
+`next start` is not used. To preview the production output locally, run
+`npm run preview`.
 
 ## How the client talks to the program
 
